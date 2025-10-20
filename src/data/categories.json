@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "name": "Computers",
+    "slug": "computers"
+  },
+  {
+    "id": "2", 
+    "name": "Tablets",
+    "slug": "tablets"
+  },
+  {
+    "id": "3",
+    "name": "Cell Phones", 
+    "slug": "cell-phones"
+  },
+  {
+    "id": "4",
+    "name": "Smart Watches",
+    "slug": "smart-watches"
+  },
+  {
+    "id": "5",
+    "name": "Mobile Accessories",
+    "slug": "mobile-accessories"
+  },
+  {
+    "id": "6",
+    "name": "Headphones",
+    "slug": "headphones"
+  },
+  {
+    "id": "7",
+    "name": "Speakers",
+    "slug": "speakers"
+  },
+  {
+    "id": "8",
+    "name": "TV & Video",
+    "slug": "tv-video"
+  },
+  {
+    "id": "9",
+    "name": "Video Games & Consoles",
+    "slug": "video-games-consoles"
+  }
+]

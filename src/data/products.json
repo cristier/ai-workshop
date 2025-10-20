@@ -1,0 +1,470 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Pro Gaming Laptop X",
+    "description": "Experience unparalleled gaming performance with the latest generation processor and a high-refresh-rate display. Built for competitive gamers.",
+    "price": 2499.99,
+    "image": "https://picsum.photos/seed/prod_001/400/300",
+    "categoryId": "1",
+    "inStock": true,
+    "rating": {
+      "average": 4.8,
+      "count": 150
+    }
+  },
+  {
+    "id": "prod_002",
+    "name": "Featherlight Ultrabook",
+    "description": "A perfect blend of portability and power, this ultrabook is designed for professionals on the go. All-day battery life and a stunning display.",
+    "price": 1399.00,
+    "image": "https://picsum.photos/seed/prod_002/400/300",
+    "categoryId": "1",
+    "inStock": true,
+    "rating": {
+      "average": 4.6,
+      "count": 210
+    }
+  },
+  {
+    "id": "prod_003",
+    "name": "Studio All-in-One Desktop",
+    "description": "A beautiful and powerful desktop computer that fits perfectly into any workspace. Ideal for creative professionals and families.",
+    "price": 1899.50,
+    "image": "https://picsum.photos/seed/prod_003/400/300",
+    "categoryId": "1",
+    "inStock": false,
+    "rating": {
+      "average": 4.7,
+      "count": 95
+    }
+  },
+  {
+    "id": "prod_004",
+    "name": "Compact Power Workstation",
+    "description": "An incredibly powerful yet compact workstation for the most demanding creative workflows. Push your creativity to its limits.",
+    "price": 3999.00,
+    "image": "https://picsum.photos/seed/prod_004/400/300",
+    "categoryId": "1",
+    "inStock": true,
+    "rating": {
+      "average": 4.9,
+      "count": 60
+    }
+  },
+  {
+    "id": "prod_005",
+    "name": "Creative Tablet Pro",
+    "description": "The ultimate tool for digital artists and creators. Features a stunning liquid retina display and powerful new creative tools.",
+    "price": 1099.00,
+    "image": "https://picsum.photos/seed/prod_005/400/300",
+    "categoryId": "2",
+    "inStock": true,
+    "rating": {
+      "average": 4.9,
+      "count": 320
+    }
+  },
+  {
+    "id": "prod_006",
+    "name": "Galaxy Tab Ultra",
+    "description": "A versatile tablet for work and play, featuring a dynamic AMOLED display and seamless connectivity with your other devices.",
+    "price": 949.99,
+    "image": "https://picsum.photos/seed/prod_006/400/300",
+    "categoryId": "2",
+    "inStock": true,
+    "rating": {
+      "average": 4.5,
+      "count": 180
+    }
+  },
+  {
+    "id": "prod_007",
+    "name": "Fire Entertainment Tablet",
+    "description": "Your portable gateway to endless entertainment. Perfect for streaming movies, reading books, and browsing the web.",
+    "price": 149.99,
+    "image": "https://picsum.photos/seed/prod_007/400/300",
+    "categoryId": "2",
+    "inStock": true,
+    "rating": {
+      "average": 4.3,
+      "count": 1250
+    }
+  },
+  {
+    "id": "prod_008",
+    "name": "Surface Pro 2-in-1",
+    "description": "The versatility of a laptop and the convenience of a tablet. A high-performance device that adapts to the way you work.",
+    "price": 1299.00,
+    "image": "https://picsum.photos/seed/prod_008/400/300",
+    "categoryId": "2",
+    "inStock": false,
+    "rating": {
+      "average": 4.6,
+      "count": 450
+    }
+  },
+  {
+    "id": "prod_009",
+    "name": "Flagship Smartphone 2025",
+    "description": "The latest in mobile technology, featuring a revolutionary camera system and an incredibly intelligent AI-powered processor.",
+    "price": 1199.00,
+    "image": "https://picsum.photos/seed/prod_009/400/300",
+    "categoryId": "3",
+    "inStock": true,
+    "rating": {
+      "average": 4.9,
+      "count": 890
+    }
+  },
+  {
+    "id": "prod_010",
+    "name": "Pixel Pro Camera Phone",
+    "description": "The smartest smartphone camera is now even smarter. Capture stunning photos in any light and edit them to perfection with AI tools.",
+    "price": 999.00,
+    "image": "https://picsum.photos/seed/prod_010/400/300",
+    "categoryId": "3",
+    "inStock": true,
+    "rating": {
+      "average": 4.8,
+      "count": 760
+    }
+  },
+  {
+    "id": "prod_011",
+    "name": "Galaxy AI Phone",
+    "description": "Unleash new levels of creativity and productivity with the power of Galaxy AI. A phone that's designed to change how you work and create.",
+    "price": 1299.99,
+    "image": "https://picsum.photos/seed/prod_011/400/300",
+    "categoryId": "3",
+    "inStock": true,
+    "rating": {
+      "average": 4.7,
+      "count": 1100
+    }
+  },
+  {
+    "id": "prod_012",
+    "name": "Speed Demon Phone",
+    "description": "Engineered for speed and performance, this phone offers a super-smooth experience and lightning-fast charging.",
+    "price": 799.00,
+    "image": "https://picsum.photos/seed/prod_012/400/300",
+    "categoryId": "3",
+    "inStock": false,
+    "rating": {
+      "average": 4.5,
+      "count": 550
+    }
+  },
+  {
+    "id": "prod_013",
+    "name": "Health & Fitness Smartwatch",
+    "description": "Your ultimate health partner, now with advanced sensors for deeper insights into your well-being. Stay active, healthy, and connected.",
+    "price": 399.00,
+    "image": "https://picsum.photos/seed/prod_013/400/300",
+    "categoryId": "4",
+    "inStock": true,
+    "rating": {
+      "average": 4.8,
+      "count": 1800
+    }
+  },
+  {
+    "id": "prod_014",
+    "name": "Galaxy Smartwatch Classic",
+    "description": "A timeless design meets modern technology. Track your fitness, manage notifications, and make payments, all from your wrist.",
+    "price": 349.99,
+    "image": "https://picsum.photos/seed/prod_014/400/300",
+    "categoryId": "4",
+    "inStock": true,
+    "rating": {
+      "average": 4.6,
+      "count": 950
+    }
+  },
+  {
+    "id": "prod_015",
+    "name": "Pixel Smartwatch 3",
+    "description": "Helpful and stylish, this smartwatch integrates seamlessly with your Pixel phone to bring you the best of Google, right on your wrist.",
+    "price": 349.00,
+    "image": "https://picsum.photos/seed/prod_015/400/300",
+    "categoryId": "4",
+    "inStock": true,
+    "rating": {
+      "average": 4.5,
+      "count": 600
+    }
+  },
+  {
+    "id": "prod_016",
+    "name": "Adventure GPS Watch",
+    "description": "Built for the most extreme adventures, this rugged GPS watch offers advanced mapping, performance metrics, and incredible battery life.",
+    "price": 699.99,
+    "image": "https://picsum.photos/seed/prod_016/400/300",
+    "categoryId": "4",
+    "inStock": true,
+    "rating": {
+      "average": 4.9,
+      "count": 450
+    }
+  },
+  {
+    "id": "prod_017",
+    "name": "High-Capacity Power Bank",
+    "description": "Never run out of power again with this 20,000mAh power bank. Fast-charge multiple devices simultaneously.",
+    "price": 49.99,
+    "image": "https://picsum.photos/seed/prod_017/400/300",
+    "categoryId": "5",
+    "inStock": true,
+    "rating": {
+      "average": 4.7,
+      "count": 3500
+    }
+  },
+  {
+    "id": "prod_018",
+    "name": "Secure Phone Grip & Stand",
+    "description": "A stylish and secure way to hold your phone. Functions as a grip, a stand, and a fashion statement.",
+    "price": 14.99,
+    "image": "https://picsum.photos/seed/prod_018/400/300",
+    "categoryId": "5",
+    "inStock": true,
+    "rating": {
+      "average": 4.5,
+      "count": 8500
+    }
+  },
+  {
+    "id": "prod_019",
+    "name": "Fast Wireless Charging Pad",
+    "description": "Simply place your phone on the pad for a fast and convenient charge. Compatible with all Qi-enabled devices.",
+    "price": 29.99,
+    "image": "https://picsum.photos/seed/prod_019/400/300",
+    "categoryId": "5",
+    "inStock": false,
+    "rating": {
+      "average": 4.6,
+      "count": 2100
+    }
+  },
+  {
+    "id": "prod_020",
+    "name": "Universal Car Phone Mount",
+    "description": "Keep your phone secure and visible while driving. Easy to install and compatible with most smartphones and cars.",
+    "price": 19.99,
+    "image": "https://picsum.photos/seed/prod_020/400/300",
+    "categoryId": "5",
+    "inStock": true,
+    "rating": {
+      "average": 4.4,
+      "count": 4200
+    }
+  },
+  {
+    "id": "prod_021",
+    "name": "Noise Cancelling Headphones",
+    "description": "Immerse yourself in sound with industry-leading noise cancellation. Enjoy crystal-clear audio for music and calls.",
+    "price": 399.99,
+    "image": "https://picsum.photos/seed/prod_021/400/300",
+    "categoryId": "6",
+    "inStock": true,
+    "rating": {
+      "average": 4.9,
+      "count": 2200
+    }
+  },
+  {
+    "id": "prod_022",
+    "name": "Pro Wireless Earbuds",
+    "description": "Experience magical sound with active noise cancellation and a customizable fit. Perfect for your daily commute or workout.",
+    "price": 249.00,
+    "image": "https://picsum.photos/seed/prod_022/400/300",
+    "categoryId": "6",
+    "inStock": true,
+    "rating": {
+      "average": 4.8,
+      "count": 3100
+    }
+  },
+  {
+    "id": "prod_023",
+    "name": "Quiet Comfort Headphones",
+    "description": "Legendary quiet, comfort, and sound. These headphones are designed to help you focus on what matters most.",
+    "price": 349.00,
+    "image": "https://picsum.photos/seed/prod_023/400/300",
+    "categoryId": "6",
+    "inStock": true,
+    "rating": {
+      "average": 4.7,
+      "count": 1900
+    }
+  },
+  {
+    "id": "prod_024",
+    "name": "Momentum Wireless Headphones",
+    "description": "Superior sound quality meets premium design. Enjoy your music with unparalleled clarity and a comfortable fit.",
+    "price": 349.95,
+    "image": "https://picsum.photos/seed/prod_024/400/300",
+    "categoryId": "6",
+    "inStock": false,
+    "rating": {
+      "average": 4.6,
+      "count": 850
+    }
+  },
+  {
+    "id": "prod_025",
+    "name": "Smart Wi-Fi Speaker",
+    "description": "A compact smart speaker that fills your room with rich, crystal-clear sound. Control it with your voice, the app, or AirPlay 2.",
+    "price": 249.00,
+    "image": "https://picsum.photos/seed/prod_025/400/300",
+    "categoryId": "7",
+    "inStock": true,
+    "rating": {
+      "average": 4.8,
+      "count": 750
+    }
+  },
+  {
+    "id": "prod_026",
+    "name": "Portable Bluetooth Speaker",
+    "description": "Take the party with you wherever you go. This waterproof speaker delivers powerful sound and long-lasting battery life.",
+    "price": 129.95,
+    "image": "https://picsum.photos/seed/prod_026/400/300",
+    "categoryId": "7",
+    "inStock": true,
+    "rating": {
+      "average": 4.7,
+      "count": 4500
+    }
+  },
+  {
+    "id": "prod_027",
+    "name": "360-Degree Sound Speaker",
+    "description": "Engineered to deliver deep, loud, and immersive sound in every direction. A portable speaker that brings music to life.",
+    "price": 299.00,
+    "image": "https://picsum.photos/seed/prod_027/400/300",
+    "categoryId": "7",
+    "inStock": true,
+    "rating": {
+      "average": 4.6,
+      "count": 1200
+    }
+  },
+  {
+    "id": "prod_028",
+    "name": "Waterproof Micro Speaker",
+    "description": "A surprisingly big sound from a small, portable speaker. It's waterproof, dustproof, and ready for any adventure.",
+    "price": 99.99,
+    "image": "https://picsum.photos/seed/prod_028/400/300",
+    "categoryId": "7",
+    "inStock": true,
+    "rating": {
+      "average": 4.5,
+      "count": 3200
+    }
+  },
+  {
+    "id": "prod_029",
+    "name": "65-inch 4K QLED TV",
+    "description": "Experience a billion shades of color with Quantum Dot technology. This smart TV brings your favorite content to life in stunning 4K.",
+    "price": 1499.99,
+    "image": "https://picsum.photos/seed/prod_029/400/300",
+    "categoryId": "8",
+    "inStock": true,
+    "rating": {
+      "average": 4.8,
+      "count": 980
+    }
+  },
+  {
+    "id": "prod_030",
+    "name": "55-inch OLED Smart TV",
+    "description": "Perfect blacks, infinite contrast, and vibrant colors. OLED technology provides a cinematic experience in your living room.",
+    "price": 1899.99,
+    "image": "https://picsum.photos/seed/prod_030/400/300",
+    "categoryId": "8",
+    "inStock": true,
+    "rating": {
+      "average": 4.9,
+      "count": 1150
+    }
+  },
+  {
+    "id": "prod_031",
+    "name": "4K Streaming Media Player",
+    "description": "The future of television is here. Enjoy content from your favorite apps with cinematic 4K Dolby Vision and Dolby Atmos sound.",
+    "price": 179.00,
+    "image": "https://picsum.photos/seed/prod_031/400/300",
+    "categoryId": "8",
+    "inStock": false,
+    "rating": {
+      "average": 4.7,
+      "count": 2500
+    }
+  },
+  {
+    "id": "prod_032",
+    "name": "4K+ Streaming Stick",
+    "description": "A powerful and portable streaming stick that's simple to use. Access thousands of channels and enjoy brilliant 4K picture quality.",
+    "price": 49.99,
+    "image": "https://picsum.photos/seed/prod_032/400/300",
+    "categoryId": "8",
+    "inStock": true,
+    "rating": {
+      "average": 4.6,
+      "count": 15000
+    }
+  },
+  {
+    "id": "prod_033",
+    "name": "Next-Gen Gaming Console",
+    "description": "The future of gaming has arrived. Experience lightning-fast loading, breathtaking immersion, and a new generation of incredible games.",
+    "price": 499.99,
+    "image": "https://picsum.photos/seed/prod_033/400/300",
+    "categoryId": "9",
+    "inStock": true,
+    "rating": {
+      "average": 4.9,
+      "count": 5500
+    }
+  },
+  {
+    "id": "prod_034",
+    "name": "Most Powerful Console Ever",
+    "description": "Play thousands of games from four generations of consoles. All games look and play best on this powerful machine.",
+    "price": 499.99,
+    "image": "https://picsum.photos/seed/prod_034/400/300",
+    "categoryId": "9",
+    "inStock": true,
+    "rating": {
+      "average": 4.8,
+      "count": 4800
+    }
+  },
+  {
+    "id": "prod_035",
+    "name": "Hybrid Gaming Console",
+    "description": "Play at home or on the go with one system. Enjoy single and multiplayer thrills anywhere, with a vibrant OLED screen.",
+    "price": 349.99,
+    "image": "https://picsum.photos/seed/prod_035/400/300",
+    "categoryId": "9",
+    "inStock": false,
+    "rating": {
+      "average": 4.7,
+      "count": 8800
+    }
+  },
+  {
+    "id": "prod_036",
+    "name": "Handheld PC Gaming",
+    "description": "All your games, on the go. A powerful, portable PC gaming device that brings your entire game library to your hands.",
+    "price": 549.00,
+    "image": "https://picsum.photos/seed/prod_036/400/300",
+    "categoryId": "9",
+    "inStock": true,
+    "rating": {
+      "average": 4.6,
+      "count": 1200
+    }
+  }
+]
