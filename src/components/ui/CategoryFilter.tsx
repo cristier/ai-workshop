@@ -17,56 +17,52 @@ export const CategoryFilter: React.FC = () => {
 
   return (
     <div>
-      <div style={{ marginBottom: '16px' }}>
-        <div style={{ display: 'flex', alignItems: 'center', marginBottom: '12px' }}>
+      <div className="mb-4">
+        <div className="flex items-center mb-3">
           <input
             id="all-products"
             type="checkbox"
             defaultChecked
-            style={{ marginRight: '8px' }}
+            className="mr-2"
           />
-          <label htmlFor="all-products" style={{ fontSize: '14px', fontWeight: '500', color: '#111827' }}>
+          <label htmlFor="all-products" className="text-sm font-medium text-gray-900">
             All Products
           </label>
-          <span style={{ marginLeft: '8px', fontSize: '12px', color: '#6b7280' }}>(54)</span>
+          <span className="ml-2 text-xs text-gray-500">(54)</span>
         </div>
       </div>
 
-      <div style={{ borderTop: '1px solid #e5e7eb', paddingTop: '16px' }}>
+      <div className="border-t border-gray-200 pt-4">
         {categories.map((category, index) => (
-          <div key={index} style={{ display: 'flex', alignItems: 'center', marginBottom: '12px' }}>
+          <div key={index} className="flex items-center mb-3">
             <input
               id={`category-${index}`}
               type="checkbox"
-              style={{ marginRight: '8px' }}
+              className="mr-2"
             />
             <label 
               htmlFor={`category-${index}`} 
-              style={{ 
-                fontSize: '14px', 
-                color: '#374151', 
-                cursor: 'pointer'
-              }}
+              className="text-sm text-gray-700 cursor-pointer"
             >
               {category}
             </label>
-            <span style={{ marginLeft: '8px', fontSize: '12px', color: '#6b7280' }}>(6)</span>
+            <span className="ml-2 text-xs text-gray-500">(6)</span>
           </div>
         ))}
       </div>
 
-      <div style={{ borderTop: '1px solid #e5e7eb', paddingTop: '16px', marginTop: '16px' }}>
-        <h4 style={{ fontSize: '14px', fontWeight: '500', color: '#111827', marginBottom: '12px' }}>
+      <div className="border-t border-gray-200 pt-4 mt-4">
+        <h4 className="text-sm font-medium text-gray-900 mb-3">
           Price Range
         </h4>
         {['Under $100', '$100 - $500', '$500 - $1000', 'Over $1000'].map((price, index) => (
-          <div key={index} style={{ display: 'flex', alignItems: 'center', marginBottom: '8px' }}>
+          <div key={index} className="flex items-center mb-2">
             <input
               id={`price-${index}`}
               type="checkbox"
-              style={{ marginRight: '8px' }}
+              className="mr-2"
             />
-            <label htmlFor={`price-${index}`} style={{ fontSize: '14px', color: '#374151' }}>
+            <label htmlFor={`price-${index}`} className="text-sm text-gray-700">
               {price}
             </label>
           </div>

@@ -55,12 +55,12 @@ export default function ProductDetailPage() {
 
   if (loading) {
     return (
-      <div style={{ minHeight: '100vh', backgroundColor: '#f9fafb' }}>
+      <div className="min-h-screen bg-gray-50">
         <Header />
         <SecondaryHeader />
-        <main style={{ maxWidth: '1200px', margin: '0 auto', padding: '32px 16px' }}>
-          <div style={{ textAlign: 'center', padding: '64px 0' }}>
-            <div style={{ fontSize: '18px', color: '#6b7280' }}>Loading product details...</div>
+        <main className="max-w-6xl mx-auto py-8 px-4">
+          <div className="text-center py-16">
+            <div className="text-lg text-gray-500">Loading product details...</div>
           </div>
         </main>
         <Footer />
@@ -70,28 +70,20 @@ export default function ProductDetailPage() {
 
   if (!product) {
     return (
-      <div style={{ minHeight: '100vh', backgroundColor: '#f9fafb' }}>
+      <div className="min-h-screen bg-gray-50">
         <Header />
         <SecondaryHeader />
-        <main style={{ maxWidth: '1200px', margin: '0 auto', padding: '32px 16px' }}>
-          <div style={{ textAlign: 'center', padding: '64px 0' }}>
-            <div style={{ fontSize: '24px', color: '#111827', marginBottom: '16px' }}>
+        <main className="max-w-6xl mx-auto py-8 px-4">
+          <div className="text-center py-16">
+            <div className="text-2xl text-gray-900 mb-4">
               Product Not Found
             </div>
-            <div style={{ fontSize: '16px', color: '#6b7280', marginBottom: '32px' }}>
+            <div className="text-base text-gray-500 mb-8">
               The product you&rsquo;re looking for doesn&rsquo;t exist.
             </div>
             <button
               onClick={handleBackToProducts}
-              style={{
-                backgroundColor: '#3b82f6',
-                color: 'white',
-                padding: '12px 24px',
-                borderRadius: '6px',
-                border: 'none',
-                cursor: 'pointer',
-                fontSize: '16px'
-              }}
+              className="bg-blue-500 hover:bg-blue-600 text-white py-3 px-6 rounded-md border-none cursor-pointer text-base"
             >
               Back to Products
             </button>
@@ -103,202 +95,127 @@ export default function ProductDetailPage() {
   }
 
   return (
-    <div style={{ minHeight: '100vh', backgroundColor: '#f9fafb' }}>
+    <div className="min-h-screen bg-gray-50">
       <Header />
       <SecondaryHeader />
       
-      <main style={{ maxWidth: '1200px', margin: '0 auto', padding: '32px 16px' }}>
+      <main className="max-w-6xl mx-auto py-8 px-4">
         {/* Breadcrumb Navigation */}
-        <nav style={{ marginBottom: '32px' }}>
-          <div style={{ display: 'flex', alignItems: 'center', fontSize: '14px', color: '#6b7280' }}>
+        <nav className="mb-8">
+          <div className="flex items-center text-sm text-gray-500">
             <button
               onClick={handleBackToProducts}
-              style={{
-                background: 'none',
-                border: 'none',
-                color: '#3b82f6',
-                cursor: 'pointer',
-                textDecoration: 'underline'
-              }}
+              className="bg-transparent border-none text-blue-500 cursor-pointer underline"
             >
               All Products
             </button>
-            <span style={{ margin: '0 8px' }}>{'>'}</span>
+            <span className="mx-2">{'>'}</span>
             <span>{product.name}</span>
           </div>
         </nav>
 
         {/* Product Details */}
-        <div style={{
-          backgroundColor: 'white',
-          borderRadius: '8px',
-          boxShadow: '0 1px 3px rgba(0,0,0,0.1)',
-          border: '1px solid #e5e7eb',
-          padding: '32px'
-        }}>
-          <div style={{ display: 'flex', gap: '48px', flexWrap: 'wrap' }}>
+        <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-8">
+          <div className="flex gap-12 flex-wrap">
             {/* Product Image */}
-            <div style={{ flex: '1', minWidth: '400px' }}>
+            <div className="flex-1 min-w-[400px]">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={product.image}
                 alt={product.name}
-                style={{
-                  width: '100%',
-                  height: '400px',
-                  objectFit: 'cover',
-                  borderRadius: '8px',
-                  marginBottom: '16px'
-                }}
+                className="w-full h-96 object-cover rounded-lg mb-4"
               />
               
               {/* Additional Product Images Placeholder */}
-              <div style={{ display: 'flex', gap: '8px' }}>
+              <div className="flex gap-2">
                 {[1, 2, 3, 4].map((index) => (
                   <div
                     key={index}
-                    style={{
-                      width: '80px',
-                      height: '80px',
-                      backgroundColor: '#f3f4f6',
-                      borderRadius: '4px',
-                      border: index === 1 ? '2px solid #3b82f6' : '1px solid #e5e7eb',
-                      cursor: 'pointer'
-                    }}
+                    className={`w-20 h-20 bg-gray-100 rounded cursor-pointer ${
+                      index === 1 ? 'border-2 border-blue-500' : 'border border-gray-200'
+                    }`}
                   ></div>
                 ))}
               </div>
             </div>
 
             {/* Product Information */}
-            <div style={{ flex: '1', minWidth: '400px' }}>
-              <h1 style={{
-                fontSize: '32px',
-                fontWeight: '700',
-                color: '#111827',
-                marginBottom: '16px',
-                lineHeight: '1.2'
-              }}>
+            <div className="flex-1 min-w-[400px]">
+              <h1 className="text-3xl font-bold text-gray-900 mb-4 leading-tight">
                 {product.name}
               </h1>
 
               {/* Rating */}
-              <div style={{ display: 'flex', alignItems: 'center', marginBottom: '16px' }}>
-                <div style={{ display: 'flex', marginRight: '8px' }}>
+              <div className="flex items-center mb-4">
+                <div className="flex mr-2">
                   {Array.from({ length: 5 }).map((_, index) => (
                     <span
                       key={index}
-                      style={{
-                        color: index < Math.floor(product.rating.average) ? '#fbbf24' : '#e5e7eb',
-                        fontSize: '20px'
-                      }}
+                      className={`text-xl ${
+                        index < Math.floor(product.rating.average) ? 'text-yellow-400' : 'text-gray-200'
+                      }`}
                     >
                       ★
                     </span>
                   ))}
                 </div>
-                <span style={{ color: '#6b7280', fontSize: '14px' }}>
+                <span className="text-gray-500 text-sm">
                   {product.rating.average} ({product.rating.count} reviews)
                 </span>
               </div>
 
               {/* Price */}
-              <div style={{ marginBottom: '24px' }}>
-                <span style={{
-                  fontSize: '36px',
-                  fontWeight: '700',
-                  color: '#3b82f6'
-                }}>
+              <div className="mb-6">
+                <span className="text-4xl font-bold text-blue-500">
                   ${product.price}
                 </span>
               </div>
 
               {/* Stock Status */}
-              <div style={{ marginBottom: '24px' }}>
-                <span style={{
-                  display: 'inline-block',
-                  padding: '4px 12px',
-                  borderRadius: '20px',
-                  fontSize: '14px',
-                  fontWeight: '500',
-                  backgroundColor: product.inStock ? '#dcfce7' : '#fee2e2',
-                  color: product.inStock ? '#166534' : '#991b1b'
-                }}>
+              <div className="mb-6">
+                <span className={`inline-block px-3 py-1 rounded-full text-sm font-medium ${
+                  product.inStock 
+                    ? 'bg-green-100 text-green-800' 
+                    : 'bg-red-100 text-red-800'
+                }`}>
                   {product.inStock ? 'In Stock' : 'Out of Stock'}
                 </span>
               </div>
 
               {/* Description */}
-              <div style={{ marginBottom: '32px' }}>
-                <h3 style={{
-                  fontSize: '18px',
-                  fontWeight: '600',
-                  color: '#111827',
-                  marginBottom: '12px'
-                }}>
+              <div className="mb-8">
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">
                   Description
                 </h3>
-                <p style={{
-                  color: '#6b7280',
-                  fontSize: '16px',
-                  lineHeight: '1.6'
-                }}>
+                <p className="text-gray-500 text-base leading-relaxed">
                   {product.description}
                 </p>
               </div>
 
               {/* Quantity Selector */}
-              <div style={{ marginBottom: '32px' }}>
-                <label style={{
-                  display: 'block',
-                  fontSize: '16px',
-                  fontWeight: '500',
-                  color: '#111827',
-                  marginBottom: '8px'
-                }}>
+              <div className="mb-8">
+                <label className="block text-base font-medium text-gray-900 mb-2">
                   Quantity
                 </label>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <div className="flex items-center gap-2">
                   <button
                     onClick={() => handleQuantityChange(quantity - 1)}
                     disabled={quantity <= 1}
-                    style={{
-                      width: '40px',
-                      height: '40px',
-                      border: '1px solid #e5e7eb',
-                      backgroundColor: 'white',
-                      cursor: quantity > 1 ? 'pointer' : 'not-allowed',
-                      borderRadius: '4px',
-                      fontSize: '18px'
-                    }}
+                    className={`w-10 h-10 border border-gray-200 bg-white rounded text-lg ${
+                      quantity > 1 ? 'cursor-pointer hover:bg-gray-50' : 'cursor-not-allowed opacity-50'
+                    }`}
                   >
                     -
                   </button>
-                  <span style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    width: '60px',
-                    height: '40px',
-                    border: '1px solid #e5e7eb',
-                    backgroundColor: 'white',
-                    borderRadius: '4px',
-                    fontSize: '16px'
-                  }}>
+                  <span className="flex items-center justify-center w-15 h-10 border border-gray-200 bg-white rounded text-base">
                     {quantity}
                   </span>
                   <button
                     onClick={() => handleQuantityChange(quantity + 1)}
                     disabled={quantity >= 10}
-                    style={{
-                      width: '40px',
-                      height: '40px',
-                      border: '1px solid #e5e7eb',
-                      backgroundColor: 'white',
-                      cursor: quantity < 10 ? 'pointer' : 'not-allowed',
-                      borderRadius: '4px',
-                      fontSize: '18px'
-                    }}
+                    className={`w-10 h-10 border border-gray-200 bg-white rounded text-lg ${
+                      quantity < 10 ? 'cursor-pointer hover:bg-gray-50' : 'cursor-not-allowed opacity-50'
+                    }`}
                   >
                     +
                   </button>
@@ -309,46 +226,21 @@ export default function ProductDetailPage() {
               <button
                 onClick={handleAddToCart}
                 disabled={!product.inStock}
-                style={{
-                  width: '100%',
-                  backgroundColor: product.inStock ? '#3b82f6' : '#d1d5db',
-                  color: product.inStock ? 'white' : '#6b7280',
-                  padding: '16px 24px',
-                  borderRadius: '8px',
-                  border: 'none',
-                  cursor: product.inStock ? 'pointer' : 'not-allowed',
-                  fontSize: '18px',
-                  fontWeight: '600',
-                  marginBottom: '16px'
-                }}
+                className={`w-full py-4 px-6 rounded-lg border-none text-lg font-semibold mb-4 ${
+                  product.inStock 
+                    ? 'bg-blue-500 hover:bg-blue-600 text-white cursor-pointer' 
+                    : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+                }`}
               >
                 {product.inStock ? `Add ${quantity} to Cart` : 'Out of Stock'}
               </button>
 
               {/* Additional Actions */}
-              <div style={{ display: 'flex', gap: '12px' }}>
-                <button style={{
-                  flex: 1,
-                  backgroundColor: 'white',
-                  color: '#374151',
-                  padding: '12px 16px',
-                  borderRadius: '6px',
-                  border: '1px solid #e5e7eb',
-                  cursor: 'pointer',
-                  fontSize: '16px'
-                }}>
+              <div className="flex gap-3">
+                <button className="flex-1 bg-white text-gray-700 py-3 px-4 rounded-md border border-gray-200 hover:bg-gray-50 cursor-pointer text-base">
                   Add to Wishlist
                 </button>
-                <button style={{
-                  flex: 1,
-                  backgroundColor: 'white',
-                  color: '#374151',
-                  padding: '12px 16px',
-                  borderRadius: '6px',
-                  border: '1px solid #e5e7eb',
-                  cursor: 'pointer',
-                  fontSize: '16px'
-                }}>
+                <button className="flex-1 bg-white text-gray-700 py-3 px-4 rounded-md border border-gray-200 hover:bg-gray-50 cursor-pointer text-base">
                   Share
                 </button>
               </div>
@@ -357,39 +249,27 @@ export default function ProductDetailPage() {
         </div>
 
         {/* Product Specifications */}
-        <div style={{
-          backgroundColor: 'white',
-          borderRadius: '8px',
-          boxShadow: '0 1px 3px rgba(0,0,0,0.1)',
-          border: '1px solid #e5e7eb',
-          padding: '32px',
-          marginTop: '24px'
-        }}>
-          <h2 style={{
-            fontSize: '24px',
-            fontWeight: '700',
-            color: '#111827',
-            marginBottom: '24px'
-          }}>
+        <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-8 mt-6">
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">
             Specifications
           </h2>
           
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '16px' }}>
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-4">
             <div>
-              <strong style={{ color: '#111827' }}>Brand:</strong>
-              <span style={{ marginLeft: '8px', color: '#6b7280' }}>TechBrand</span>
+              <strong className="text-gray-900">Brand:</strong>
+              <span className="ml-2 text-gray-500">TechBrand</span>
             </div>
             <div>
-              <strong style={{ color: '#111827' }}>Model:</strong>
-              <span style={{ marginLeft: '8px', color: '#6b7280' }}>TB-{product.id}</span>
+              <strong className="text-gray-900">Model:</strong>
+              <span className="ml-2 text-gray-500">TB-{product.id}</span>
             </div>
             <div>
-              <strong style={{ color: '#111827' }}>Warranty:</strong>
-              <span style={{ marginLeft: '8px', color: '#6b7280' }}>2 Years</span>
+              <strong className="text-gray-900">Warranty:</strong>
+              <span className="ml-2 text-gray-500">2 Years</span>
             </div>
             <div>
-              <strong style={{ color: '#111827' }}>Shipping:</strong>
-              <span style={{ marginLeft: '8px', color: '#6b7280' }}>Free shipping on orders over $100</span>
+              <strong className="text-gray-900">Shipping:</strong>
+              <span className="ml-2 text-gray-500">Free shipping on orders over $100</span>
             </div>
           </div>
         </div>

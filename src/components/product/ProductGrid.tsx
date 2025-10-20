@@ -29,62 +29,35 @@ const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
   return (
     <div 
       onClick={handleProductClick}
-      style={{
-        backgroundColor: 'white',
-        borderRadius: '8px',
-        boxShadow: '0 2px 8px rgba(0,0,0,0.1)',
-        transition: 'box-shadow 0.2s ease',
-        overflow: 'hidden',
-        cursor: 'pointer'
-      }}
-      onMouseEnter={(e) => {
-        e.currentTarget.style.boxShadow = '0 4px 12px rgba(0,0,0,0.15)';
-      }}
-      onMouseLeave={(e) => {
-        e.currentTarget.style.boxShadow = '0 2px 8px rgba(0,0,0,0.1)';
-      }}
+      className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200 overflow-hidden cursor-pointer"
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={product.image}
         alt={product.name}
-        style={{
-          width: '100%',
-          height: '192px',
-          objectFit: 'cover'
-        }}
+        className="w-full h-48 object-cover"
       />
-      <div style={{ padding: '16px' }}>
-        <h3 style={{ 
-          fontSize: '18px', 
-          fontWeight: '600', 
-          color: '#111827', 
-          marginBottom: '8px',
-          lineHeight: '1.4'
-        }}>
+      <div className="p-4">
+        <h3 className="text-lg font-semibold text-gray-900 mb-2 leading-snug">
           {product.name}
         </h3>
-        <p style={{ 
-          color: '#6b7280', 
-          fontSize: '14px', 
-          marginBottom: '12px',
+        <p className="text-gray-500 text-sm mb-3 overflow-hidden" style={{
           display: '-webkit-box',
           WebkitLineClamp: 2,
-          WebkitBoxOrient: 'vertical',
-          overflow: 'hidden'
+          WebkitBoxOrient: 'vertical'
         }}>
           {product.description}
         </p>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <div style={{ fontSize: '20px', fontWeight: '700', color: '#3b82f6' }}>
+        <div className="flex justify-between items-center">
+          <div className="text-xl font-bold text-blue-500">
             ${product.price}
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', fontSize: '14px', color: '#6b7280' }}>
-            <span style={{ color: '#fbbf24', marginRight: '4px' }}>★</span>
+          <div className="flex items-center text-sm text-gray-500">
+            <span className="text-yellow-400 mr-1">★</span>
             {product.rating.average} ({product.rating.count})
           </div>
         </div>
-        <div style={{ marginTop: '12px' }}>
+        <div className="mt-3">
           {product.inStock ? (
             <button 
               onClick={(e) => {
@@ -92,29 +65,12 @@ const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
                 console.log(`Adding ${product.name} to cart`);
                 // TODO: Implement cart functionality
               }}
-              style={{
-                width: '100%',
-                backgroundColor: '#3b82f6',
-                color: 'white',
-                padding: '8px 16px',
-                borderRadius: '6px',
-                border: 'none',
-                cursor: 'pointer',
-                transition: 'background-color 0.2s ease'
-              }}
+              className="w-full bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded-md border-none cursor-pointer transition-colors duration-200"
             >
               Add to Cart
             </button>
           ) : (
-            <button style={{
-              width: '100%',
-              backgroundColor: '#d1d5db',
-              color: '#6b7280',
-              padding: '8px 16px',
-              borderRadius: '6px',
-              border: 'none',
-              cursor: 'not-allowed'
-            }}>
+            <button className="w-full bg-gray-300 text-gray-500 py-2 px-4 rounded-md border-none cursor-not-allowed">
               Out of Stock
             </button>
           )}
@@ -144,39 +100,15 @@ export const ProductGrid: React.FC = () => {
 
   if (loading) {
     return (
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
-        gap: '24px'
-      }}>
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(280px,1fr))] gap-6">
         {/* Loading skeletons */}
         {Array.from({ length: 6 }).map((_, index) => (
-          <div key={index} style={{ animation: 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite' }}>
-            <div style={{
-              backgroundColor: '#e5e7eb',
-              borderRadius: '6px',
-              height: '256px',
-              marginBottom: '16px'
-            }}></div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-              <div style={{
-                height: '16px',
-                backgroundColor: '#e5e7eb',
-                borderRadius: '4px',
-                width: '75%'
-              }}></div>
-              <div style={{
-                height: '16px',
-                backgroundColor: '#e5e7eb',
-                borderRadius: '4px',
-                width: '50%'
-              }}></div>
-              <div style={{
-                height: '24px',
-                backgroundColor: '#e5e7eb',
-                borderRadius: '4px',
-                width: '25%'
-              }}></div>
+          <div key={index} className="animate-pulse">
+            <div className="bg-gray-200 rounded-md h-64 mb-4"></div>
+            <div className="flex flex-col gap-2">
+              <div className="h-4 bg-gray-200 rounded w-3/4"></div>
+              <div className="h-4 bg-gray-200 rounded w-1/2"></div>
+              <div className="h-6 bg-gray-200 rounded w-1/4"></div>
             </div>
           </div>
         ))}
@@ -186,19 +118,15 @@ export const ProductGrid: React.FC = () => {
 
   if (products.length === 0) {
     return (
-      <div style={{ textAlign: 'center', padding: '48px 0' }}>
-        <div style={{ color: '#6b7280', fontSize: '18px' }}>No products found</div>
-        <p style={{ color: '#9ca3af', marginTop: '8px' }}>Try adjusting your search or filter criteria</p>
+      <div className="text-center py-12">
+        <div className="text-gray-500 text-lg">No products found</div>
+        <p className="text-gray-400 mt-2">Try adjusting your search or filter criteria</p>
       </div>
     );
   }
 
   return (
-    <div style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
-      gap: '24px'
-    }}>
+    <div className="grid grid-cols-[repeat(auto-fill,minmax(280px,1fr))] gap-6">
       {products.map((product) => (
         <ProductCard
           key={product.id}

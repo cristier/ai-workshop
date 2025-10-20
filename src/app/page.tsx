@@ -6,7 +6,7 @@ import { CategoryFilter } from "@/components/ui/CategoryFilter";
 
 export default function Home() {
   return (
-    <div style={{ minHeight: '100vh', backgroundColor: '#f9fafb' }}>
+    <div className="min-h-screen bg-gray-50">
       {/* Header */}
       <Header />
       
@@ -14,18 +14,12 @@ export default function Home() {
       <SecondaryHeader />
 
       {/* Main Content */}
-      <main style={{ maxWidth: '1200px', margin: '0 auto', padding: '32px 16px' }}>
-        <div style={{ display: 'flex', gap: '32px', minHeight: '600px' }}>
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="flex gap-8 min-h-[600px]">
           {/* Left Sidebar - Category Filter */}
-          <aside style={{ width: '300px', flexShrink: 0 }}>
-            <div style={{ 
-              backgroundColor: 'white', 
-              borderRadius: '8px', 
-              boxShadow: '0 1px 3px rgba(0,0,0,0.1)', 
-              border: '1px solid #e5e7eb', 
-              padding: '24px' 
-            }}>
-              <h2 style={{ fontSize: '18px', fontWeight: '600', color: '#111827', marginBottom: '16px' }}>
+          <aside className="w-80 flex-shrink-0">
+            <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-6">
+              <h2 className="text-lg font-semibold text-gray-900 mb-4">
                 Categories
               </h2>
               <CategoryFilter />
@@ -33,17 +27,11 @@ export default function Home() {
           </aside>
 
           {/* Main Product Grid */}
-          <section style={{ flex: 1 }}>
-            <div style={{ 
-              backgroundColor: 'white', 
-              borderRadius: '8px', 
-              boxShadow: '0 1px 3px rgba(0,0,0,0.1)', 
-              border: '1px solid #e5e7eb', 
-              padding: '24px' 
-            }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px' }}>
-                <h1 style={{ fontSize: '24px', fontWeight: '700', color: '#111827' }}>All Products</h1>
-                <span style={{ fontSize: '14px', color: '#6b7280' }}>54 products found</span>
+          <section className="flex-1">
+            <div className="bg-white rounded-lg shadow-sm border border-gray-200 p-6">
+              <div className="flex justify-between items-center mb-6">
+                <h1 className="text-2xl font-bold text-gray-900">All Products</h1>
+                <span className="text-sm text-gray-500">54 products found</span>
               </div>
               <ProductGrid />
             </div>
